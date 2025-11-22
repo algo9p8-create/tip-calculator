@@ -1,0 +1,74 @@
+* {
+    box-sizing: border-box;
+}
+body {
+    background-color: aqua;
+    display: flex;
+    height: 100vh;
+    align-items: center;
+    justify-content: center;
+}
+#wrapper {
+    max-width: 400px;
+    background-color: white;
+}
+h1 {
+    color: white;
+    background-color: rgb(219, 12, 12);
+    text-align: center;
+    padding: 10px;
+    margin: 0px;
+}
+label {
+    font-weight: 500;
+}
+#bill-ctn {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+    padding: 20px;
+}
+#bill-ctn input {
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px solid black;
+}
+#rate-ctn {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+    padding: 20px;
+}
+#rate-ctn input {
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px solid black;
+}
+button {
+    display: block;
+    margin: 15px auto;
+    width: 220px;
+    height: 40px;
+    background-color: hsl(300, 100%, 30%);
+    border: 1px solid hsl(300, 100%, 30%);
+}
+button:hover{
+    background-color: hsl(300, 100%, 20%);
+}
+#tip-amount, #total-amount {
+    background-color: hsl(0, 0%, 73%);
+    padding: 10px;
+    margin: 15px;
+}
+#total-amount {
+    color: red;
+}
+hr {
+    border: 1px solid rgba(0, 0, 0, 0.705);
+}
+#billErrorMsg, #rateErrorMsg {
+    color: red;
+    text-align: center;
+}
